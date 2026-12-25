@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f3f4ed">
+<title>词径 WordTrail · 雅思词卡</title>
+<link rel="icon" href="%%MARK%%">
+<style>%%STYLE%%</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <button class="brand" data-nav="learn" aria-label="词径首页">
+      <img src="%%MARK%%" width="42" height="42" alt=""><span>词径 <i>WordTrail</i></span>
+    </button>
+    <nav aria-label="主导航" id="nav"></nav>
+    <div class="brandnote"><span>IELTS</span> 雅思词卡</div>
+  </div>
+</header>
+<aside role="alert" id="warning" hidden></aside>
+<main id="app"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="file" accept="image/*" hidden>
+<input type="file" id="camera" accept="image/*" capture="environment" hidden>
+<dialog id="prefs" aria-labelledby="prefs-title"></dialog>
+<script id="wordbank" type="application/json">%%WORDS%%</script>
+<script>
+const media={landscape:"%%LANDSCAPE%%",sample:"%%PASSAGE%%",passage:%%TEXT%%};
+%%MODEL%%
+%%RECOGNITION%%
+%%VIEW%%
+%%ACTIONS%%
+</script>
+</body>
+</html>

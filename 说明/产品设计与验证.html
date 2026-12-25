@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>词径 WordTrail · 雅思词卡产品设计与验证</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+:root{--ink:#133d34;--pine:#155647;--muted:#506961;--line:#d6e1d7;--gold:#f6c578;--pale:#eaf2e9}
+html,body{padding:0;margin:0;background:#dce4de;color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;font-size:15px;line-height:1.65;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{position:relative;width:210mm;height:297mm;background:#fffef9;margin:0 auto;padding:12mm 14mm 14mm;break-after:page;overflow:hidden}
+.page:last-child{break-after:auto}
+header,footer,.line{display:flex;align-items:center;justify-content:space-between}
+header{font-size:13px;font-weight:bold;letter-spacing:.03em;padding-bottom:15px;border-bottom:1px solid var(--line);margin-bottom:31px}
+header span{display:flex;align-items:center;gap:9px}
+header img{width:31px;height:31px;border-radius:8px}
+header i{font:italic 16px Georgia}
+header small,footer{font-size:12px;color:var(--muted);font-weight:500}
+footer{position:absolute;left:14mm;right:14mm;bottom:10mm;border-top:1px solid var(--line);padding-top:12px}
+footer strong{letter-spacing:.16em}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:32px;font-weight:700;line-height:1.39;letter-spacing:-.04em}
+h2{font-size:21px;line-height:1.5}
+h3{font-size:16px;line-height:1.55}
+p{color:#37574f}
+em{color:var(--pine);font:italic 1.14em Georgia}
+.eyebrow{font:bold 12px Arial;letter-spacing:.18em;color:#507768;margin:0 0 15px}
+.lead{margin-top:15px;font-size:16px;line-height:1.8}
+.intro{display:grid;grid-template-columns:1fr 228px;gap:32px;align-items:center}
+.brand{font:normal 67px/1 Georgia;letter-spacing:-.045em;margin:10px 0 21px}
+.brand strong{font:700 43px/1.15 "Microsoft YaHei";display:block;margin-bottom:6px}
+.phone{display:block;width:100%;border:1px solid #c5d7cc;border-radius:18px;box-shadow:0 10px 24px #072e230c}
+.stats{display:flex;margin-top:28px;gap:28px}
+.stats b{display:block;font:32px Georgia;color:#174c40}
+.stats span{color:var(--muted);font-size:13px}
+.banner{background:var(--ink);color:#fffdf3;padding:20px 25px;border-radius:18px;position:relative;margin:27px 0}
+.banner strong{color:var(--gold)}
+.banner p{color:#eff7ee;font-size:15px;margin:5px 0 0}
+.twocol,.three{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.twocol article,.step,.tech{border-top:1px solid var(--line);padding:15px 0 0}
+.twocol h3,.step h3{margin-bottom:7px}
+.delay{font:italic 17px Georgia;letter-spacing:.02em;color:var(--pine);margin-right:8px}
+.three{grid-template-columns:repeat(3,1fr);gap:18px;margin:24px 0 26px}
+.three figcaption{margin-top:13px;color:#486259;font-size:13px}
+.three h3{margin-bottom:5px;color:var(--ink)}
+.mini{font-size:12px;color:var(--muted)}
+.note{padding:17px 21px;background:var(--pale);border-radius:14px;margin-top:18px}
+.note p{font-size:14px}
+.note strong{display:block;margin-bottom:6px}
+.wide{width:100%;display:block;border:1px solid var(--line);border-radius:14px;margin-top:20px}
+.caption{font-size:12px;color:var(--muted);margin:10px 0 18px}
+.tech{display:grid;grid-template-columns:45px 1fr;gap:16px;padding:16px 0}
+.tech>b{width:43px;height:43px;border-radius:13px;display:grid;place-content:center;background:#e3eddf;font:bold italic 24px Georgia}
+.tech p{margin-top:5px;font-size:14px}
+.tech code{color:#557063;font-size:12px}
+.techs{margin-top:22px}
+code{font:13px Consolas,"Microsoft YaHei",monospace}
+.verify{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:12px 0 19px}
+.verify div{border-radius:15px;background:var(--ink);color:white;padding:16px 19px}
+.verify b{display:block;color:var(--gold);font:31px Georgia}
+.verify p{color:white;font-size:14px}
+.route{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:16px 0 19px}
+.route span{font-size:14px;font-weight:600;padding:9px 14px;background:var(--pale);border-radius:10px}
+@media screen{.page{margin:18px auto;box-shadow:0 15px 65px #102a2314}}
+</style>
+</head>
+<body>
+<section class="page">
+<header><span><img src="../Web/mark.svg">词径 <i>WordTrail</i></span><small>移动应用开发　/　期末项目 · 教育方向</small></header>
+<div class="intro">
+  <div>
+    <p class="eyebrow">IELTS　/　VOCABULARY</p>
+    <div class="brand"><strong>词径</strong>WordTrail</div>
+    <h2>从读得懂，到想得起</h2>
+    <p class="lead">面向准备雅思学术类考试的学生，把英文阅读中遇到的词变成一张张能听、能查、能定时复习的卡片。</p>
+    <div class="stats"><div><b>120</b><span>精选词卡</span></div><div><b>8</b><span>主题词组</span></div><div><b>262</b><span>原形与常见变形</span></div></div>
+  </div>
+  <img class="phone" src="screens/learn.png" alt="第一张新词卡 sustainable">
+</div>
+<div class="banner"><h2>场景　<strong>做完一篇英文阅读后</strong></h2>
+<p>学生在一篇讲城市绿地的文章中碰到 <i>habitats</i>。他希望把这个词连同用法记住，几天后换了一篇文章，依然能根据上下文想起它。</p></div>
+<div class="twocol">
+<article><h3><span class="delay">01</span>抄词花时间，词形容易重复</h3><p>拍摄或粘贴段落，一次识别多行英文。将常见变形归到原形，核对后只保留想学的词。卡片提供常用搭配与双语例句。</p></article>
+<article><h3><span class="delay">02</span>见过单词，换个句子就想不起</h3><p>先做语境填空，再看答案和例句。根据回忆难度安排下一次练习，优先复习已到期的单词。</p></article>
+</div>
+<p class="caption" style="margin-top:21px">场景为设计假设。词库用于原型演示，例句与短文为自编练习，未使用雅思官方试题。</p>
+<footer><span>用户与场景　/　界面为可交互网页原型实拍</span><strong>01 / 04</strong></footer>
+</section>
+<section class="page">
+<header><span><img src="../Web/mark.svg">词径 <i>WordTrail</i></span><small>核心流程　/　学新词与复习</small></header>
+<div class="eyebrow">01 — 02　/　LEARN &amp; RECALL</div>
+<h1>先想意思，再试着把词写出来</h1>
+<p class="lead">以 <em>sustainable</em> 为例。学习时可以听读、收藏并查看搭配。只有完成自评才计入进度。复习时可以选择语境填空，或切回看词回忆。</p>
+<div class="three">
+<figure><img class="phone" src="screens/back.png" alt="新词背面"><figcaption><h3>01　翻卡核对</h3>常用搭配与例句一起呈现。若这次没想起来，点「忘了」。</figcaption></figure>
+<figure><img class="phone" src="screens/review.png" alt="复习入口"><figcaption><h3>02　查看日程</h3>新词进入复习队列。即使还没到期，也能复习全部已学词。</figcaption></figure>
+<figure><img class="phone" src="screens/cloze.png" alt="复习填空"><figcaption><h3>03　语境填空</h3>隐藏目标单词，输入答案后核对。拼写结果只作提示，由学生评分。</figcaption></figure>
+</div>
+<div class="note"><strong>首轮自评决定下一次复习时间</strong>
+<p>忘了 → 10 分钟　　模糊 → 1 天　　记住了 → 3 天</p>
+<p>到期后连续记住，间隔逐步延长到 7、14、30 天。提前练习可以缩短间隔，但不会推迟已有计划。</p></div>
+<p class="caption" style="margin-top:14px">每日目标可选 5、8、12 或 20 个新词。复习按次数单列，重复练习同一张卡不会增加新词数。</p>
+<footer><span>学习记录保存在本机　/　可在「词库」检索或再次练习</span><strong>02 / 04</strong></footer>
+</section>
+<section class="page">
+<header><span><img src="../Web/mark.svg">词径 <i>WordTrail</i></span><small>核心流程　/　从阅读中摘词</small></header>
+<div class="eyebrow">03　/　READ &amp; COLLECT</div>
+<h1>从一段原文中选出两张词卡</h1>
+<p class="lead">打开「阅读摘词」，点击「试读示例图片」。原图位于 <code>WordTrail/Passage.png</code>。识别完成后可以编辑文本，再点「提取词卡」重新匹配。</p>
+<img class="wide" src="screens/read.png" alt="本地图片识别与挑选两个词条">
+<p class="caption">断网浏览器实测　/　从示例图片中匹配到 7 个词条，勾选 biodiversity 与 habitat。</p>
+<div class="twocol">
+<article><h3>从识别到匹配</h3><p>按段落中的出现顺序提取词条。<em>habitats</em> 会匹配到 <em>habitat</em>。保留同一词条第一次命中的位置，避免重复加入。</p></article>
+<article><h3>从摘词到复习</h3><p>点「加入摘词并学习」，两张卡依次出现。完成评分的词进入复习日程，尚未评分的词仍可在「词库 → 摘词」找到。</p></article>
+</div>
+<div class="note"><strong>材料、权限与失败处理</strong><p>相机不可用时可改用照片、粘贴文字或示例原文。拍摄和粘贴只用于本次识别，持久化摘词只记词条编号。另可主动下载课堂短文，格式或内容检查失败会保留上次缓存。</p></div>
+<footer><span>词库只收录本地词条　/　识别结果可人工校正</span><strong>03 / 04</strong></footer>
+</section>
+<section class="page">
+<header><span><img src="../Web/mark.svg">词径 <i>WordTrail</i></span><small>技术要求　/　验证范围</small></header>
+<div class="eyebrow">ENGINEERING　/　iOS 17+ · SWIFTUI</div>
+<h1>四个技术项如何支撑学习流程</h1>
+<div class="techs">
+<div class="tech"><b>b</b><div><h3>AI 识别与词形处理</h3><p>Vision 识别英文图像。先查词形表，未命中时尝试 Natural Language 词元分析，最终只接受本地词库中的词。网页使用随包的 Tesseract 英文模型与词形表。</p><code>Capture.swift · Lexicon.swift · Web/recognition.js</code></div></div>
+<div class="tech"><b>c</b><div><h3>相机与陀螺仪</h3><p>相机采集阅读材料。Core Motion 读取角速度，连续稳定后提示可以拍摄。传感器只用于提示，不锁定快门，结束拍摄后停止采样。</p><code>Capture.swift · ReadingView.swift · Info.plist</code></div></div>
+<div class="tech"><b>d</b><div><h3>后台任务与网络读取</h3><p>图像识别和词条提取在后台执行。URLSession 按需获取课堂短文，校验响应、大小和内容后更新本地缓存。内附仅监听本机的示例服务。</p><code>PassageClient.swift · StudyStore.swift · Lessons/server.py</code></div></div>
+<div class="tech"><b>e</b><div><h3>音频与图像处理</h3><p>AVSpeechSynthesizer 朗读单词及例句，优先选用英式英语。Image I/O 根据照片方向采样，缩减识别前的图像尺寸。网页朗读依赖本机可用的英语语音。</p><code>WordTrailApp.swift · StudyCard.swift · Capture.swift</code></div></div>
+</div>
+<div class="verify"><div><b>31 / 31</b><p>Swift 核心测试通过</p></div><div><b>22 / 22</b><p>浏览器检查通过</p></div></div>
+<h3>实测与待验证项目</h3>
+<p style="font-size:14px;margin-top:5px">Windows 环境使用 Swift 6.1.2 与 Chrome。已检验学习调度、持久化、实际图片识别、本机 HTTP 请求和四种视口宽度。iOS 项目通过资源及语法检查，另附 4 个界面测试。Xcode 构建、模拟器界面、Apple Vision、相机、陀螺仪和实际发音仍需在 Apple 环境验证。</p>
+<p class="caption" style="margin-top:14px">本项目由 Codex AI 辅助开发，操作视频展示网页原型。详细复验方法和日志见 README 与 Checks。</p>
+<footer><span>技术实现与验证　/　WordTrail</span><strong>04 / 04</strong></footer>
+</section>
+</body></html>

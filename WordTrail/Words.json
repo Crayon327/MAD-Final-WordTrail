@@ -1,0 +1,1534 @@
+[
+  {
+    "term": "sustainable",
+    "topic": "自然与环境",
+    "pos": "adj.",
+    "ipa": "səˈsteɪnəbl",
+    "meaning": "可持续的，可长期维持的",
+    "phrase": "sustainable development",
+    "example": "A sustainable transport system must work for people without cars.",
+    "translation": "可持续的交通系统必须满足无车人群的需要。",
+    "forms": []
+  },
+  {
+    "term": "habitat",
+    "topic": "自然与环境",
+    "pos": "n.",
+    "ipa": "ˈhæbɪtæt",
+    "meaning": "栖息地",
+    "phrase": "protect a habitat",
+    "example": "A strip of grass beside a field can provide a habitat for insects.",
+    "translation": "农田边的一条草带就能为昆虫提供栖息地。",
+    "forms": [
+      "habitats"
+    ]
+  },
+  {
+    "term": "biodiversity",
+    "topic": "自然与环境",
+    "pos": "n.",
+    "ipa": "ˌbaɪəʊdaɪˈvɜːsəti",
+    "meaning": "生物多样性",
+    "phrase": "preserve biodiversity",
+    "example": "Researchers use birdsong to track changes in urban biodiversity.",
+    "translation": "研究人员通过鸟鸣追踪城市生物多样性的变化。",
+    "forms": []
+  },
+  {
+    "term": "conserve",
+    "topic": "自然与环境",
+    "pos": "v.",
+    "ipa": "kənˈsɜːv",
+    "meaning": "保护，节约",
+    "phrase": "conserve water",
+    "example": "Farmers cover the soil with straw to conserve water.",
+    "translation": "农民用秸秆覆盖土壤以保持水分。",
+    "forms": [
+      "conserving",
+      "conserved",
+      "conserves"
+    ]
+  },
+  {
+    "term": "emission",
+    "topic": "自然与环境",
+    "pos": "n.",
+    "ipa": "ɪˈmɪʃn",
+    "meaning": "排放，排放物",
+    "phrase": "carbon emissions",
+    "example": "The new rule limits the emission of gases from factories.",
+    "translation": "新规定限制工厂排放气体。",
+    "forms": [
+      "emissions"
+    ]
+  },
+  {
+    "term": "renewable",
+    "topic": "自然与环境",
+    "pos": "adj.",
+    "ipa": "rɪˈnjuːəbl",
+    "meaning": "可再生的",
+    "phrase": "renewable energy",
+    "example": "The island plans to meet its winter demand with renewable energy.",
+    "translation": "该岛计划用可再生能源满足冬季需求。",
+    "forms": []
+  },
+  {
+    "term": "scarce",
+    "topic": "自然与环境",
+    "pos": "adj.",
+    "ipa": "skeəs",
+    "meaning": "稀缺的，不足的",
+    "phrase": "scarce resources",
+    "example": "Fresh water remains scarce on several small islands.",
+    "translation": "一些小岛上的淡水仍然匮乏。",
+    "forms": []
+  },
+  {
+    "term": "mitigate",
+    "topic": "自然与环境",
+    "pos": "v.",
+    "ipa": "ˈmɪtɪɡeɪt",
+    "meaning": "减轻，缓解",
+    "phrase": "mitigate the impact",
+    "example": "Planting trees can mitigate the effects of summer heat.",
+    "translation": "种树可以缓解夏季高温的影响。",
+    "forms": [
+      "mitigating",
+      "mitigated",
+      "mitigates"
+    ]
+  },
+  {
+    "term": "erosion",
+    "topic": "自然与环境",
+    "pos": "n.",
+    "ipa": "ɪˈrəʊʒn",
+    "meaning": "侵蚀，冲蚀",
+    "phrase": "soil erosion",
+    "example": "Exposed slopes are especially vulnerable to soil erosion.",
+    "translation": "裸露的山坡尤其容易发生土壤侵蚀。",
+    "forms": []
+  },
+  {
+    "term": "restore",
+    "topic": "自然与环境",
+    "pos": "v.",
+    "ipa": "rɪˈstɔː",
+    "meaning": "使恢复，修复",
+    "phrase": "restore a wetland",
+    "example": "The village closed an old drainage channel to restore the wetland.",
+    "translation": "村民封闭了一条旧排水渠以修复湿地。",
+    "forms": [
+      "restoring",
+      "restored",
+      "restores"
+    ]
+  },
+  {
+    "term": "drought",
+    "topic": "自然与环境",
+    "pos": "n.",
+    "ipa": "draʊt",
+    "meaning": "干旱，旱灾",
+    "phrase": "a prolonged drought",
+    "example": "A prolonged drought forced the town to ration water.",
+    "translation": "长期干旱迫使该镇限量供水。",
+    "forms": [
+      "droughts"
+    ]
+  },
+  {
+    "term": "resilient",
+    "topic": "自然与环境",
+    "pos": "adj.",
+    "ipa": "rɪˈzɪliənt",
+    "meaning": "适应力强的，能恢复的",
+    "phrase": "resilient to change",
+    "example": "Mixed forests may be more resilient to disease.",
+    "translation": "混交林抵御病害的能力可能更强。",
+    "forms": []
+  },
+  {
+    "term": "ecosystem",
+    "topic": "自然与环境",
+    "pos": "n.",
+    "ipa": "ˈiːkəʊsɪstəm",
+    "meaning": "生态系统",
+    "phrase": "a fragile ecosystem",
+    "example": "A change in water temperature can disturb an entire ecosystem.",
+    "translation": "水温的变化可能扰乱整个生态系统。",
+    "forms": [
+      "ecosystems"
+    ]
+  },
+  {
+    "term": "contaminate",
+    "topic": "自然与环境",
+    "pos": "v.",
+    "ipa": "kənˈtæmɪneɪt",
+    "meaning": "污染，使受污染",
+    "phrase": "contaminate groundwater",
+    "example": "Leaks from storage tanks can contaminate nearby wells.",
+    "translation": "储罐泄漏可能会污染附近的水井。",
+    "forms": [
+      "contaminating",
+      "contaminated",
+      "contaminates"
+    ]
+  },
+  {
+    "term": "deplete",
+    "topic": "自然与环境",
+    "pos": "v.",
+    "ipa": "dɪˈpliːt",
+    "meaning": "大量消耗，使枯竭",
+    "phrase": "deplete reserves",
+    "example": "Excessive irrigation can deplete underground water reserves.",
+    "translation": "过度灌溉可能耗尽地下水储备。",
+    "forms": [
+      "depleting",
+      "depleted",
+      "depletes"
+    ]
+  },
+  {
+    "term": "infrastructure",
+    "topic": "城市与交通",
+    "pos": "n.",
+    "ipa": "ˈɪnfrəstrʌktʃə",
+    "meaning": "基础设施",
+    "phrase": "public infrastructure",
+    "example": "New housing needs to be supported by adequate infrastructure.",
+    "translation": "新建住宅需要充足的基础设施配套。",
+    "forms": []
+  },
+  {
+    "term": "congestion",
+    "topic": "城市与交通",
+    "pos": "n.",
+    "ipa": "kənˈdʒestʃən",
+    "meaning": "拥堵，堵塞",
+    "phrase": "traffic congestion",
+    "example": "Flexible working hours could ease congestion in the morning.",
+    "translation": "弹性工作时间有望缓解早高峰拥堵。",
+    "forms": []
+  },
+  {
+    "term": "commute",
+    "topic": "城市与交通",
+    "pos": "v.",
+    "ipa": "kəˈmjuːt",
+    "meaning": "上下班通勤",
+    "phrase": "commute by rail",
+    "example": "Many nurses commute to the hospital by train.",
+    "translation": "许多护士乘火车到医院上班。",
+    "forms": [
+      "commuting",
+      "commuted",
+      "commutes"
+    ]
+  },
+  {
+    "term": "pedestrian",
+    "topic": "城市与交通",
+    "pos": "n.",
+    "ipa": "pəˈdestriən",
+    "meaning": "行人",
+    "phrase": "pedestrian safety",
+    "example": "A pedestrian should be able to cross the square safely.",
+    "translation": "行人应当能够安全地穿过广场。",
+    "forms": [
+      "pedestrians"
+    ]
+  },
+  {
+    "term": "accessible",
+    "topic": "城市与交通",
+    "pos": "adj.",
+    "ipa": "əkˈsesəbl",
+    "meaning": "可到达的，便于使用的",
+    "phrase": "accessible to everyone",
+    "example": "The lift makes both platforms accessible to wheelchair users.",
+    "translation": "有了电梯，轮椅使用者可以到达两个站台。",
+    "forms": []
+  },
+  {
+    "term": "density",
+    "topic": "城市与交通",
+    "pos": "n.",
+    "ipa": "ˈdensəti",
+    "meaning": "密度",
+    "phrase": "population density",
+    "example": "Population density varies widely across the capital.",
+    "translation": "首都各区的人口密度差异很大。",
+    "forms": [
+      "densities"
+    ]
+  },
+  {
+    "term": "affordable",
+    "topic": "城市与交通",
+    "pos": "adj.",
+    "ipa": "əˈfɔːdəbl",
+    "meaning": "负担得起的",
+    "phrase": "affordable housing",
+    "example": "Few of the new flats are affordable for local teachers.",
+    "translation": "当地教师买得起的新公寓寥寥无几。",
+    "forms": []
+  },
+  {
+    "term": "urban",
+    "topic": "城市与交通",
+    "pos": "adj.",
+    "ipa": "ˈɜːbən",
+    "meaning": "城市的，城镇的",
+    "phrase": "urban planning",
+    "example": "Community gardens offer urban residents a place to meet.",
+    "translation": "社区花园为城市居民提供了聚会的场所。",
+    "forms": []
+  },
+  {
+    "term": "suburb",
+    "topic": "城市与交通",
+    "pos": "n.",
+    "ipa": "ˈsʌbɜːb",
+    "meaning": "郊区，城郊住宅区",
+    "phrase": "a residential suburb",
+    "example": "The railway turned a quiet suburb into a busy commercial centre.",
+    "translation": "铁路将宁静的郊区变成了繁忙的商业中心。",
+    "forms": [
+      "suburbs"
+    ]
+  },
+  {
+    "term": "allocate",
+    "topic": "城市与交通",
+    "pos": "v.",
+    "ipa": "ˈæləkeɪt",
+    "meaning": "分配，划拨",
+    "phrase": "allocate funds to",
+    "example": "Councils must decide how to allocate space on narrow streets.",
+    "translation": "地方议会必须决定如何分配狭窄街道上的空间。",
+    "forms": [
+      "allocating",
+      "allocated",
+      "allocates"
+    ]
+  },
+  {
+    "term": "integrate",
+    "topic": "城市与交通",
+    "pos": "v.",
+    "ipa": "ˈɪntɪɡreɪt",
+    "meaning": "使整合，融入",
+    "phrase": "integrate into",
+    "example": "The city aims to integrate bike hire into its bus network.",
+    "translation": "该市希望将自行车租赁纳入公交网络。",
+    "forms": [
+      "integrating",
+      "integrated",
+      "integrates"
+    ]
+  },
+  {
+    "term": "proximity",
+    "topic": "城市与交通",
+    "pos": "n.",
+    "ipa": "prɒkˈsɪməti",
+    "meaning": "邻近，接近",
+    "phrase": "in close proximity to",
+    "example": "The school was chosen for its proximity to a station.",
+    "translation": "这所学校因靠近车站而入选。",
+    "forms": []
+  },
+  {
+    "term": "redevelop",
+    "topic": "城市与交通",
+    "pos": "v.",
+    "ipa": "ˌriːdɪˈveləp",
+    "meaning": "重新开发，改建",
+    "phrase": "redevelop a site",
+    "example": "Residents voted to redevelop the former industrial site.",
+    "translation": "居民投票决定重新开发这片旧工业用地。",
+    "forms": [
+      "redeveloping",
+      "redeveloped",
+      "redevelops"
+    ]
+  },
+  {
+    "term": "capacity",
+    "topic": "城市与交通",
+    "pos": "n.",
+    "ipa": "kəˈpæsəti",
+    "meaning": "容量，承载能力",
+    "phrase": "at full capacity",
+    "example": "The line already operates at full capacity on weekdays.",
+    "translation": "这条线路在工作日已满负荷运行。",
+    "forms": [
+      "capacities"
+    ]
+  },
+  {
+    "term": "sufficient",
+    "topic": "城市与交通",
+    "pos": "adj.",
+    "ipa": "səˈfɪʃnt",
+    "meaning": "足够的，充分的",
+    "phrase": "sufficient space",
+    "example": "The old terminal lacks sufficient space for waiting passengers.",
+    "translation": "旧航站楼没有足够的空间容纳候机旅客。",
+    "forms": []
+  },
+  {
+    "term": "innovation",
+    "topic": "科技与创新",
+    "pos": "n.",
+    "ipa": "ˌɪnəˈveɪʃn",
+    "meaning": "创新，革新",
+    "phrase": "technological innovation",
+    "example": "The design prize encourages innovation in rural transport.",
+    "translation": "这项设计奖鼓励农村交通领域的创新。",
+    "forms": [
+      "innovations"
+    ]
+  },
+  {
+    "term": "automate",
+    "topic": "科技与创新",
+    "pos": "v.",
+    "ipa": "ˈɔːtəmeɪt",
+    "meaning": "使自动化",
+    "phrase": "automate a process",
+    "example": "The library plans to automate the sorting of returned books.",
+    "translation": "图书馆计划让还书分拣自动化。",
+    "forms": [
+      "automating",
+      "automated",
+      "automates"
+    ]
+  },
+  {
+    "term": "privacy",
+    "topic": "科技与创新",
+    "pos": "n.",
+    "ipa": "ˈprɪvəsi",
+    "meaning": "隐私，私密性",
+    "phrase": "protect privacy",
+    "example": "The survey collects no names to protect the privacy of participants.",
+    "translation": "为保护参与者的隐私，调查不收集姓名。",
+    "forms": []
+  },
+  {
+    "term": "efficient",
+    "topic": "科技与创新",
+    "pos": "adj.",
+    "ipa": "ɪˈfɪʃnt",
+    "meaning": "高效的",
+    "phrase": "energy efficient",
+    "example": "An efficient engine uses less fuel for the same journey.",
+    "translation": "行驶同样的路程，高效发动机消耗的燃料更少。",
+    "forms": []
+  },
+  {
+    "term": "device",
+    "topic": "科技与创新",
+    "pos": "n.",
+    "ipa": "dɪˈvaɪs",
+    "meaning": "设备，装置",
+    "phrase": "a portable device",
+    "example": "The device measures changes in air quality every hour.",
+    "translation": "该装置每小时测量一次空气质量的变化。",
+    "forms": [
+      "devices"
+    ]
+  },
+  {
+    "term": "reliable",
+    "topic": "科技与创新",
+    "pos": "adj.",
+    "ipa": "rɪˈlaɪəbl",
+    "meaning": "可靠的，可信赖的",
+    "phrase": "a reliable source",
+    "example": "A reliable internet connection is essential for remote lessons.",
+    "translation": "远程课程离不开稳定可靠的网络连接。",
+    "forms": []
+  },
+  {
+    "term": "obsolete",
+    "topic": "科技与创新",
+    "pos": "adj.",
+    "ipa": "ˈɒbsəliːt",
+    "meaning": "过时的，淘汰的",
+    "phrase": "become obsolete",
+    "example": "Old file formats may become obsolete within a decade.",
+    "translation": "旧文件格式可能在十年内被淘汰。",
+    "forms": []
+  },
+  {
+    "term": "adopt",
+    "topic": "科技与创新",
+    "pos": "v.",
+    "ipa": "əˈdɒpt",
+    "meaning": "采用，采纳",
+    "phrase": "adopt a strategy",
+    "example": "Small firms are often the first to adopt new tools.",
+    "translation": "小企业往往率先使用新工具。",
+    "forms": [
+      "adopting",
+      "adopted",
+      "adopts"
+    ]
+  },
+  {
+    "term": "barrier",
+    "topic": "科技与创新",
+    "pos": "n.",
+    "ipa": "ˈbæriə",
+    "meaning": "障碍，壁垒",
+    "phrase": "a barrier to entry",
+    "example": "High initial costs remain a barrier to wider adoption.",
+    "translation": "高昂的初期成本仍然阻碍着更广泛的应用。",
+    "forms": [
+      "barriers"
+    ]
+  },
+  {
+    "term": "transform",
+    "topic": "科技与创新",
+    "pos": "v.",
+    "ipa": "trænsˈfɔːm",
+    "meaning": "彻底改变，使转变",
+    "phrase": "transform an industry",
+    "example": "Low-cost sensors could transform the way crops are monitored.",
+    "translation": "低成本传感器有望彻底改变作物监测方式。",
+    "forms": [
+      "transforming",
+      "transformed",
+      "transforms"
+    ]
+  },
+  {
+    "term": "access",
+    "topic": "科技与创新",
+    "pos": "n.",
+    "ipa": "ˈækses",
+    "meaning": "使用机会，获取途径",
+    "phrase": "access to information",
+    "example": "The grant gives students access to a digital archive.",
+    "translation": "这笔拨款让学生可以使用数字档案库。",
+    "forms": []
+  },
+  {
+    "term": "virtual",
+    "topic": "科技与创新",
+    "pos": "adj.",
+    "ipa": "ˈvɜːtʃuəl",
+    "meaning": "虚拟的，数字模拟的",
+    "phrase": "a virtual tour",
+    "example": "A virtual tour allows visitors to explore the cave from home.",
+    "translation": "虚拟导览让游客足不出户便能探索洞穴。",
+    "forms": []
+  },
+  {
+    "term": "enhance",
+    "topic": "科技与创新",
+    "pos": "v.",
+    "ipa": "ɪnˈhɑːns",
+    "meaning": "提高，增强",
+    "phrase": "enhance performance",
+    "example": "Clear labels can enhance the usability of a mobile app.",
+    "translation": "清晰的标签可以提高移动应用的易用性。",
+    "forms": [
+      "enhancing",
+      "enhanced",
+      "enhances"
+    ]
+  },
+  {
+    "term": "potential",
+    "topic": "科技与创新",
+    "pos": "adj.",
+    "ipa": "pəˈtenʃl",
+    "meaning": "潜在的，可能的",
+    "phrase": "potential benefits",
+    "example": "Engineers tested the bridge model to identify potential risks.",
+    "translation": "工程师测试桥梁模型以识别潜在风险。",
+    "forms": []
+  },
+  {
+    "term": "widespread",
+    "topic": "科技与创新",
+    "pos": "adj.",
+    "ipa": "ˈwaɪdspred",
+    "meaning": "广泛的，普遍的",
+    "phrase": "widespread use",
+    "example": "The widespread use of sensors has increased the demand for batteries.",
+    "translation": "传感器的广泛使用增加了对电池的需求。",
+    "forms": []
+  },
+  {
+    "term": "curriculum",
+    "topic": "教育与学习",
+    "pos": "n.",
+    "ipa": "kəˈrɪkjələm",
+    "meaning": "课程体系，教学大纲",
+    "phrase": "a broad curriculum",
+    "example": "The new curriculum includes a year of practical work.",
+    "translation": "新课程体系包括一年的实践学习。",
+    "forms": [
+      "curricula"
+    ]
+  },
+  {
+    "term": "literacy",
+    "topic": "教育与学习",
+    "pos": "n.",
+    "ipa": "ˈlɪtərəsi",
+    "meaning": "读写能力，素养",
+    "phrase": "digital literacy",
+    "example": "The library runs a digital literacy course for older adults.",
+    "translation": "图书馆为老年人开设数字素养课程。",
+    "forms": []
+  },
+  {
+    "term": "acquire",
+    "topic": "教育与学习",
+    "pos": "v.",
+    "ipa": "əˈkwaɪə",
+    "meaning": "获得，习得",
+    "phrase": "acquire a skill",
+    "example": "Children acquire new words through repeated exposure.",
+    "translation": "儿童通过反复接触习得新词。",
+    "forms": [
+      "acquiring",
+      "acquired",
+      "acquires"
+    ]
+  },
+  {
+    "term": "retain",
+    "topic": "教育与学习",
+    "pos": "v.",
+    "ipa": "rɪˈteɪn",
+    "meaning": "记住，保留",
+    "phrase": "retain information",
+    "example": "Short quizzes help learners retain unfamiliar terms.",
+    "translation": "小测验帮助学习者记住陌生的术语。",
+    "forms": [
+      "retaining",
+      "retained",
+      "retains"
+    ]
+  },
+  {
+    "term": "assessment",
+    "topic": "教育与学习",
+    "pos": "n.",
+    "ipa": "əˈsesmənt",
+    "meaning": "评估，考核",
+    "phrase": "continuous assessment",
+    "example": "The final grade combines an exam with continuous assessment.",
+    "translation": "最终成绩综合了考试与平时考核的结果。",
+    "forms": [
+      "assessments"
+    ]
+  },
+  {
+    "term": "motivation",
+    "topic": "教育与学习",
+    "pos": "n.",
+    "ipa": "ˌməʊtɪˈveɪʃn",
+    "meaning": "动机，积极性",
+    "phrase": "intrinsic motivation",
+    "example": "A sense of progress can strengthen motivation to study.",
+    "translation": "感受到进步能增强学习动力。",
+    "forms": []
+  },
+  {
+    "term": "compulsory",
+    "topic": "教育与学习",
+    "pos": "adj.",
+    "ipa": "kəmˈpʌlsəri",
+    "meaning": "强制的，必修的",
+    "phrase": "compulsory education",
+    "example": "Swimming lessons are compulsory in this district.",
+    "translation": "该区将游泳课列为必修课。",
+    "forms": []
+  },
+  {
+    "term": "vocational",
+    "topic": "教育与学习",
+    "pos": "adj.",
+    "ipa": "vəʊˈkeɪʃənl",
+    "meaning": "职业技能的",
+    "phrase": "vocational training",
+    "example": "The college offers vocational training in solar panel installation.",
+    "translation": "该学院提供太阳能板安装职业培训。",
+    "forms": []
+  },
+  {
+    "term": "concentrate",
+    "topic": "教育与学习",
+    "pos": "v.",
+    "ipa": "ˈkɒnsntreɪt",
+    "meaning": "集中注意力",
+    "phrase": "concentrate on",
+    "example": "Some students find it hard to concentrate in open study areas.",
+    "translation": "有些学生在开放式自习区难以集中注意力。",
+    "forms": [
+      "concentrating",
+      "concentrated",
+      "concentrates"
+    ]
+  },
+  {
+    "term": "fundamental",
+    "topic": "教育与学习",
+    "pos": "adj.",
+    "ipa": "ˌfʌndəˈmentl",
+    "meaning": "基础的，根本的",
+    "phrase": "a fundamental skill",
+    "example": "Asking precise questions is a fundamental research skill.",
+    "translation": "提出明确的问题是基本的研究技能。",
+    "forms": []
+  },
+  {
+    "term": "encourage",
+    "topic": "教育与学习",
+    "pos": "v.",
+    "ipa": "ɪnˈkʌrɪdʒ",
+    "meaning": "鼓励，促进",
+    "phrase": "encourage participation",
+    "example": "Smaller classes may encourage quieter students to speak.",
+    "translation": "小班教学可能鼓励较为安静的学生发言。",
+    "forms": [
+      "encouraging",
+      "encouraged",
+      "encourages"
+    ]
+  },
+  {
+    "term": "peer",
+    "topic": "教育与学习",
+    "pos": "n.",
+    "ipa": "pɪə",
+    "meaning": "同龄人，同辈",
+    "phrase": "peer feedback",
+    "example": "A peer can often explain a difficult concept in familiar terms.",
+    "translation": "同伴往往能用熟悉的说法解释难懂的概念。",
+    "forms": [
+      "peers"
+    ]
+  },
+  {
+    "term": "independent",
+    "topic": "教育与学习",
+    "pos": "adj.",
+    "ipa": "ˌɪndɪˈpendənt",
+    "meaning": "独立的，自主的",
+    "phrase": "independent learning",
+    "example": "Each student completes an independent project in the final term.",
+    "translation": "每名学生在最后一学期独立完成一个项目。",
+    "forms": []
+  },
+  {
+    "term": "participate",
+    "topic": "教育与学习",
+    "pos": "v.",
+    "ipa": "pɑːˈtɪsɪpeɪt",
+    "meaning": "参与，参加",
+    "phrase": "participate in",
+    "example": "All learners can participate in the weekly debate online.",
+    "translation": "所有学习者都可以在线参加每周的辩论。",
+    "forms": [
+      "participating",
+      "participated",
+      "participates"
+    ]
+  },
+  {
+    "term": "feedback",
+    "topic": "教育与学习",
+    "pos": "n.",
+    "ipa": "ˈfiːdbæk",
+    "meaning": "反馈，意见",
+    "phrase": "constructive feedback",
+    "example": "Writers need time to act on feedback from readers.",
+    "translation": "写作者需要时间根据读者的反馈作出修改。",
+    "forms": []
+  },
+  {
+    "term": "inequality",
+    "topic": "社会与经济",
+    "pos": "n.",
+    "ipa": "ˌɪnɪˈkwɒləti",
+    "meaning": "不平等，差距",
+    "phrase": "income inequality",
+    "example": "The report examines income inequality between regions.",
+    "translation": "报告研究了地区之间的收入差距。",
+    "forms": []
+  },
+  {
+    "term": "incentive",
+    "topic": "社会与经济",
+    "pos": "n.",
+    "ipa": "ɪnˈsentɪv",
+    "meaning": "激励，诱因",
+    "phrase": "a financial incentive",
+    "example": "A deposit gives customers an incentive to return glass bottles.",
+    "translation": "押金能激励顾客归还玻璃瓶。",
+    "forms": [
+      "incentives"
+    ]
+  },
+  {
+    "term": "subsidy",
+    "topic": "社会与经济",
+    "pos": "n.",
+    "ipa": "ˈsʌbsədi",
+    "meaning": "补贴，津贴",
+    "phrase": "a government subsidy",
+    "example": "A small subsidy helped the farm buy a new pump.",
+    "translation": "一笔小额补贴帮助农场购置了新水泵。",
+    "forms": [
+      "subsidies"
+    ]
+  },
+  {
+    "term": "revenue",
+    "topic": "社会与经济",
+    "pos": "n.",
+    "ipa": "ˈrevənjuː",
+    "meaning": "收入，收益",
+    "phrase": "generate revenue",
+    "example": "Ticket sales generate most of the museum's revenue.",
+    "translation": "门票销售贡献了博物馆的大部分收入。",
+    "forms": [
+      "revenues"
+    ]
+  },
+  {
+    "term": "expenditure",
+    "topic": "社会与经济",
+    "pos": "n.",
+    "ipa": "ɪkˈspendɪtʃə",
+    "meaning": "开支，支出",
+    "phrase": "public expenditure",
+    "example": "The chart compares household expenditure on food and rent.",
+    "translation": "图表比较了家庭在食品和房租上的支出。",
+    "forms": [
+      "expenditures"
+    ]
+  },
+  {
+    "term": "labour",
+    "topic": "社会与经济",
+    "pos": "n.",
+    "ipa": "ˈleɪbə",
+    "meaning": "劳动力，劳动",
+    "phrase": "the labour market",
+    "example": "The local labour market changes with the tourist season.",
+    "translation": "当地劳动力市场随旅游季节而变化。",
+    "forms": [
+      "labor"
+    ]
+  },
+  {
+    "term": "productivity",
+    "topic": "社会与经济",
+    "pos": "n.",
+    "ipa": "ˌprɒdʌkˈtɪvəti",
+    "meaning": "生产率，效率",
+    "phrase": "boost productivity",
+    "example": "The factory measured productivity in units per worker.",
+    "translation": "该工厂以每名工人的产量衡量生产率。",
+    "forms": []
+  },
+  {
+    "term": "consumer",
+    "topic": "社会与经济",
+    "pos": "n.",
+    "ipa": "kənˈsjuːmə",
+    "meaning": "消费者",
+    "phrase": "consumer demand",
+    "example": "The survey tracks consumer demand for reusable packaging.",
+    "translation": "该调查追踪消费者对可重复使用包装的需求。",
+    "forms": [
+      "consumers"
+    ]
+  },
+  {
+    "term": "prosperity",
+    "topic": "社会与经济",
+    "pos": "n.",
+    "ipa": "prɒˈsperəti",
+    "meaning": "繁荣，富足",
+    "phrase": "economic prosperity",
+    "example": "Trade brought prosperity to several fishing ports.",
+    "translation": "贸易为几个渔港带来了繁荣。",
+    "forms": []
+  },
+  {
+    "term": "investment",
+    "topic": "社会与经济",
+    "pos": "n.",
+    "ipa": "ɪnˈvestmənt",
+    "meaning": "投资，投入",
+    "phrase": "long-term investment",
+    "example": "Reliable transport can attract investment to smaller towns.",
+    "translation": "可靠的交通可以为小城镇吸引投资。",
+    "forms": [
+      "investments"
+    ]
+  },
+  {
+    "term": "decline",
+    "topic": "社会与经济",
+    "pos": "v.",
+    "ipa": "dɪˈklaɪn",
+    "meaning": "下降，减少",
+    "phrase": "decline steadily",
+    "example": "Demand may decline as cheaper alternatives appear.",
+    "translation": "随着更便宜的替代品出现，需求可能会下降。",
+    "forms": [
+      "declining",
+      "declined",
+      "declines"
+    ]
+  },
+  {
+    "term": "household",
+    "topic": "社会与经济",
+    "pos": "n.",
+    "ipa": "ˈhaʊshəʊld",
+    "meaning": "家庭，住户",
+    "phrase": "household income",
+    "example": "Each household received a separate energy bill.",
+    "translation": "每户都收到了一份单独的能源账单。",
+    "forms": [
+      "households"
+    ]
+  },
+  {
+    "term": "restrict",
+    "topic": "社会与经济",
+    "pos": "v.",
+    "ipa": "rɪˈstrɪkt",
+    "meaning": "限制，约束",
+    "phrase": "restrict access",
+    "example": "Short opening hours can restrict access to public services.",
+    "translation": "开放时间过短会限制人们使用公共服务。",
+    "forms": [
+      "restricting",
+      "restricted",
+      "restricts"
+    ]
+  },
+  {
+    "term": "distribute",
+    "topic": "社会与经济",
+    "pos": "v.",
+    "ipa": "dɪˈstrɪbjuːt",
+    "meaning": "分发，分配",
+    "phrase": "distribute resources",
+    "example": "The council uses population figures to distribute funds.",
+    "translation": "议会依据人口数据分配资金。",
+    "forms": [
+      "distributing",
+      "distributed",
+      "distributes"
+    ]
+  },
+  {
+    "term": "employment",
+    "topic": "社会与经济",
+    "pos": "n.",
+    "ipa": "ɪmˈplɔɪmənt",
+    "meaning": "就业，工作",
+    "phrase": "secure employment",
+    "example": "The project created seasonal employment for local residents.",
+    "translation": "该项目为当地居民创造了季节性就业机会。",
+    "forms": []
+  },
+  {
+    "term": "heritage",
+    "topic": "文化与传播",
+    "pos": "n.",
+    "ipa": "ˈherɪtɪdʒ",
+    "meaning": "遗产，传统",
+    "phrase": "cultural heritage",
+    "example": "The fishing boats form part of the region's cultural heritage.",
+    "translation": "这些渔船是该地区文化遗产的一部分。",
+    "forms": []
+  },
+  {
+    "term": "preserve",
+    "topic": "文化与传播",
+    "pos": "v.",
+    "ipa": "prɪˈzɜːv",
+    "meaning": "保护，保存",
+    "phrase": "preserve traditions",
+    "example": "Local groups record interviews to preserve oral histories.",
+    "translation": "当地团体通过录制访谈保存口述历史。",
+    "forms": [
+      "preserving",
+      "preserved",
+      "preserves"
+    ]
+  },
+  {
+    "term": "diversity",
+    "topic": "文化与传播",
+    "pos": "n.",
+    "ipa": "daɪˈvɜːsəti",
+    "meaning": "多样性，差异",
+    "phrase": "cultural diversity",
+    "example": "The festival celebrates the diversity of the city's music.",
+    "translation": "该节日展现了这座城市音乐的多样性。",
+    "forms": []
+  },
+  {
+    "term": "identity",
+    "topic": "文化与传播",
+    "pos": "n.",
+    "ipa": "aɪˈdentəti",
+    "meaning": "身份，认同",
+    "phrase": "a sense of identity",
+    "example": "A shared language can strengthen a sense of identity.",
+    "translation": "共同的语言可以增强认同感。",
+    "forms": [
+      "identities"
+    ]
+  },
+  {
+    "term": "indigenous",
+    "topic": "文化与传播",
+    "pos": "adj.",
+    "ipa": "ɪnˈdɪdʒənəs",
+    "meaning": "当地的，原生的",
+    "phrase": "indigenous languages",
+    "example": "Schools are working with elders to teach indigenous languages.",
+    "translation": "学校正与长者合作教授原住民语言。",
+    "forms": []
+  },
+  {
+    "term": "contemporary",
+    "topic": "文化与传播",
+    "pos": "adj.",
+    "ipa": "kənˈtemprəri",
+    "meaning": "当代的，现代的",
+    "phrase": "contemporary art",
+    "example": "The gallery pairs historical maps with contemporary photographs.",
+    "translation": "画廊将历史地图与当代照片配对展出。",
+    "forms": []
+  },
+  {
+    "term": "audience",
+    "topic": "文化与传播",
+    "pos": "n.",
+    "ipa": "ˈɔːdiəns",
+    "meaning": "受众，观众",
+    "phrase": "reach a wider audience",
+    "example": "Subtitles helped the film reach a wider audience.",
+    "translation": "字幕帮助这部影片吸引了更多观众。",
+    "forms": [
+      "audiences"
+    ]
+  },
+  {
+    "term": "portray",
+    "topic": "文化与传播",
+    "pos": "v.",
+    "ipa": "pɔːˈtreɪ",
+    "meaning": "描绘，刻画",
+    "phrase": "portray as",
+    "example": "The adverts portray city life as effortless.",
+    "translation": "这些广告把城市生活描绘得轻松自在。",
+    "forms": [
+      "portraying",
+      "portrayed",
+      "portrays"
+    ]
+  },
+  {
+    "term": "influence",
+    "topic": "文化与传播",
+    "pos": "n.",
+    "ipa": "ˈɪnfluəns",
+    "meaning": "影响，影响力",
+    "phrase": "an influence on",
+    "example": "Radio still has a strong influence on local music.",
+    "translation": "广播对当地音乐依然有很大影响。",
+    "forms": [
+      "influences"
+    ]
+  },
+  {
+    "term": "bias",
+    "topic": "文化与传播",
+    "pos": "n.",
+    "ipa": "ˈbaɪəs",
+    "meaning": "偏见，偏差",
+    "phrase": "media bias",
+    "example": "The choice of photographs can reveal bias in reporting.",
+    "translation": "照片的选择可能暴露报道中的偏见。",
+    "forms": [
+      "biases"
+    ]
+  },
+  {
+    "term": "interpret",
+    "topic": "文化与传播",
+    "pos": "v.",
+    "ipa": "ɪnˈtɜːprɪt",
+    "meaning": "解读，解释",
+    "phrase": "interpret a message",
+    "example": "Viewers may interpret the same image in different ways.",
+    "translation": "观众对同一幅图像可能有不同的解读。",
+    "forms": [
+      "interpreting",
+      "interpreted",
+      "interprets"
+    ]
+  },
+  {
+    "term": "authentic",
+    "topic": "文化与传播",
+    "pos": "adj.",
+    "ipa": "ɔːˈθentɪk",
+    "meaning": "真实的，原真的",
+    "phrase": "an authentic account",
+    "example": "Letters offer an authentic account of daily life at sea.",
+    "translation": "书信真实地记录了海上的日常生活。",
+    "forms": []
+  },
+  {
+    "term": "tradition",
+    "topic": "文化与传播",
+    "pos": "n.",
+    "ipa": "trəˈdɪʃn",
+    "meaning": "传统，惯例",
+    "phrase": "an oral tradition",
+    "example": "The town has a long tradition of weaving by hand.",
+    "translation": "该镇有悠久的手工编织传统。",
+    "forms": [
+      "traditions"
+    ]
+  },
+  {
+    "term": "minority",
+    "topic": "文化与传播",
+    "pos": "n.",
+    "ipa": "maɪˈnɒrəti",
+    "meaning": "少数，少数群体",
+    "phrase": "a small minority",
+    "example": "Only a minority of visitors chose an audio guide.",
+    "translation": "只有少数游客选择了语音导览。",
+    "forms": [
+      "minorities"
+    ]
+  },
+  {
+    "term": "interaction",
+    "topic": "文化与传播",
+    "pos": "n.",
+    "ipa": "ˌɪntərˈækʃn",
+    "meaning": "交流，互动",
+    "phrase": "social interaction",
+    "example": "The shared courtyard encourages interaction between neighbours.",
+    "translation": "共用庭院促进了邻里交流。",
+    "forms": [
+      "interactions"
+    ]
+  },
+  {
+    "term": "evidence",
+    "topic": "学术阅读",
+    "pos": "n.",
+    "ipa": "ˈevɪdəns",
+    "meaning": "证据，根据",
+    "phrase": "empirical evidence",
+    "example": "The small sample provides limited evidence for the claim.",
+    "translation": "这个小样本能为该论点提供的证据有限。",
+    "forms": []
+  },
+  {
+    "term": "hypothesis",
+    "topic": "学术阅读",
+    "pos": "n.",
+    "ipa": "haɪˈpɒθəsɪs",
+    "meaning": "假设，假说",
+    "phrase": "test a hypothesis",
+    "example": "The team designed a second experiment to test the hypothesis.",
+    "translation": "团队设计了第二个实验来检验这一假设。",
+    "forms": [
+      "hypotheses"
+    ]
+  },
+  {
+    "term": "assess",
+    "topic": "学术阅读",
+    "pos": "v.",
+    "ipa": "əˈses",
+    "meaning": "评估，估计",
+    "phrase": "assess the impact",
+    "example": "Researchers used interviews to assess the impact of the scheme.",
+    "translation": "研究人员通过访谈评估该计划的影响。",
+    "forms": [
+      "assessing",
+      "assessed",
+      "assesses"
+    ]
+  },
+  {
+    "term": "indicate",
+    "topic": "学术阅读",
+    "pos": "v.",
+    "ipa": "ˈɪndɪkeɪt",
+    "meaning": "表明，显示",
+    "phrase": "indicate a trend",
+    "example": "The results indicate a shift in public opinion.",
+    "translation": "结果显示公众意见发生了变化。",
+    "forms": [
+      "indicating",
+      "indicated",
+      "indicates"
+    ]
+  },
+  {
+    "term": "substantial",
+    "topic": "学术阅读",
+    "pos": "adj.",
+    "ipa": "səbˈstænʃl",
+    "meaning": "大量的，可观的",
+    "phrase": "a substantial increase",
+    "example": "The study found a substantial gap between the two groups.",
+    "translation": "研究发现两组之间存在很大差距。",
+    "forms": []
+  },
+  {
+    "term": "consistent",
+    "topic": "学术阅读",
+    "pos": "adj.",
+    "ipa": "kənˈsɪstənt",
+    "meaning": "一致的，吻合的",
+    "phrase": "consistent with",
+    "example": "The results are consistent with the earlier findings.",
+    "translation": "结果与先前的发现一致。",
+    "forms": []
+  },
+  {
+    "term": "assumption",
+    "topic": "学术阅读",
+    "pos": "n.",
+    "ipa": "əˈsʌmpʃn",
+    "meaning": "假定，假设",
+    "phrase": "an underlying assumption",
+    "example": "The model rests on the assumption that prices remain stable.",
+    "translation": "该模型基于价格保持稳定的假设。",
+    "forms": [
+      "assumptions"
+    ]
+  },
+  {
+    "term": "derive",
+    "topic": "学术阅读",
+    "pos": "v.",
+    "ipa": "dɪˈraɪv",
+    "meaning": "获得，推导出",
+    "phrase": "derive from",
+    "example": "The authors derive their estimates from census records.",
+    "translation": "作者根据人口普查记录推算出估计值。",
+    "forms": [
+      "deriving",
+      "derived",
+      "derives"
+    ]
+  },
+  {
+    "term": "evaluate",
+    "topic": "学术阅读",
+    "pos": "v.",
+    "ipa": "ɪˈvæljueɪt",
+    "meaning": "评价，评估",
+    "phrase": "evaluate the effectiveness",
+    "example": "A follow-up survey will evaluate the effectiveness of the course.",
+    "translation": "后续调查将评估课程的成效。",
+    "forms": [
+      "evaluating",
+      "evaluated",
+      "evaluates"
+    ]
+  },
+  {
+    "term": "correlation",
+    "topic": "学术阅读",
+    "pos": "n.",
+    "ipa": "ˌkɒrəˈleɪʃn",
+    "meaning": "相关，关联",
+    "phrase": "a positive correlation",
+    "example": "A correlation between two variables does not establish causation.",
+    "translation": "两个变量相关并不能证明存在因果关系。",
+    "forms": [
+      "correlations"
+    ]
+  },
+  {
+    "term": "variable",
+    "topic": "学术阅读",
+    "pos": "n.",
+    "ipa": "ˈveəriəbl",
+    "meaning": "变量，可变因素",
+    "phrase": "a key variable",
+    "example": "Temperature was the only variable changed in the second trial.",
+    "translation": "温度是第二次试验中唯一改变的变量。",
+    "forms": [
+      "variables"
+    ]
+  },
+  {
+    "term": "justify",
+    "topic": "学术阅读",
+    "pos": "v.",
+    "ipa": "ˈdʒʌstɪfaɪ",
+    "meaning": "证明合理，为…提供依据",
+    "phrase": "justify a decision",
+    "example": "The authors use cost data to justify their choice of materials.",
+    "translation": "作者用成本数据说明其选材的合理性。",
+    "forms": [
+      "justifying",
+      "justified",
+      "justifies"
+    ]
+  },
+  {
+    "term": "relevant",
+    "topic": "学术阅读",
+    "pos": "adj.",
+    "ipa": "ˈreləvənt",
+    "meaning": "相关的，切题的",
+    "phrase": "relevant to",
+    "example": "Only two studies were directly relevant to the question.",
+    "translation": "只有两项研究与这个问题直接相关。",
+    "forms": []
+  },
+  {
+    "term": "contradict",
+    "topic": "学术阅读",
+    "pos": "v.",
+    "ipa": "ˌkɒntrəˈdɪkt",
+    "meaning": "与…矛盾，反驳",
+    "phrase": "contradict a claim",
+    "example": "The latest measurements appear to contradict the original claim.",
+    "translation": "最新测量结果似乎与最初的说法相矛盾。",
+    "forms": [
+      "contradicting",
+      "contradicted",
+      "contradicts"
+    ]
+  },
+  {
+    "term": "conclude",
+    "topic": "学术阅读",
+    "pos": "v.",
+    "ipa": "kənˈkluːd",
+    "meaning": "得出结论",
+    "phrase": "conclude that",
+    "example": "The authors conclude that further trials are necessary.",
+    "translation": "作者得出的结论是有必要进行更多试验。",
+    "forms": [
+      "concluding",
+      "concluded",
+      "concludes"
+    ]
+  },
+  {
+    "term": "proportion",
+    "topic": "图表写作",
+    "pos": "n.",
+    "ipa": "prəˈpɔːʃn",
+    "meaning": "比例，份额",
+    "phrase": "a large proportion of",
+    "example": "The proportion of commuters using buses rose to 40 per cent.",
+    "translation": "乘公交通勤的人群占比上升至百分之四十。",
+    "forms": [
+      "proportions"
+    ]
+  },
+  {
+    "term": "fluctuate",
+    "topic": "图表写作",
+    "pos": "v.",
+    "ipa": "ˈflʌktʃueɪt",
+    "meaning": "波动，起伏",
+    "phrase": "fluctuate between",
+    "example": "Monthly sales tend to fluctuate between 200 and 300 units.",
+    "translation": "每月销量通常在二百到三百件之间波动。",
+    "forms": [
+      "fluctuating",
+      "fluctuated",
+      "fluctuates"
+    ]
+  },
+  {
+    "term": "peak",
+    "topic": "图表写作",
+    "pos": "v.",
+    "ipa": "piːk",
+    "meaning": "达到峰值",
+    "phrase": "peak at",
+    "example": "Passenger numbers usually peak at around eight in the morning.",
+    "translation": "客流量通常在早上八点左右达到峰值。",
+    "forms": [
+      "peaking",
+      "peaked",
+      "peaks"
+    ]
+  },
+  {
+    "term": "gradual",
+    "topic": "图表写作",
+    "pos": "adj.",
+    "ipa": "ˈɡrædʒuəl",
+    "meaning": "逐渐的，渐进的",
+    "phrase": "a gradual rise",
+    "example": "The graph shows a gradual fall in fuel consumption.",
+    "translation": "图中显示燃料消耗量逐渐下降。",
+    "forms": []
+  },
+  {
+    "term": "sharply",
+    "topic": "图表写作",
+    "pos": "adv.",
+    "ipa": "ˈʃɑːpli",
+    "meaning": "急剧地，大幅地",
+    "phrase": "fall sharply",
+    "example": "The cost of rail travel rose sharply in June.",
+    "translation": "铁路出行成本在六月急剧上升。",
+    "forms": []
+  },
+  {
+    "term": "stable",
+    "topic": "图表写作",
+    "pos": "adj.",
+    "ipa": "ˈsteɪbl",
+    "meaning": "稳定的，平稳的",
+    "phrase": "remain stable",
+    "example": "The birth rate remained stable over the next five years.",
+    "translation": "接下来的五年中出生率保持稳定。",
+    "forms": []
+  },
+  {
+    "term": "approximately",
+    "topic": "图表写作",
+    "pos": "adv.",
+    "ipa": "əˈprɒksɪmətli",
+    "meaning": "大约，近似地",
+    "phrase": "approximately half",
+    "example": "Coal accounted for approximately half of total output.",
+    "translation": "煤炭约占总产量的一半。",
+    "forms": []
+  },
+  {
+    "term": "respectively",
+    "topic": "图表写作",
+    "pos": "adv.",
+    "ipa": "rɪˈspektɪvli",
+    "meaning": "分别地，各自地",
+    "phrase": "10 and 20 respectively",
+    "example": "The two sites attracted 400 and 600 visitors respectively.",
+    "translation": "这两个景点分别吸引了四百名和六百名游客。",
+    "forms": []
+  },
+  {
+    "term": "whereas",
+    "topic": "图表写作",
+    "pos": "conj.",
+    "ipa": "ˌweərˈæz",
+    "meaning": "而，然而",
+    "phrase": "whereas the figure for",
+    "example": "Bus use increased whereas train travel declined.",
+    "translation": "公交出行增加，而铁路出行减少。",
+    "forms": []
+  },
+  {
+    "term": "exceed",
+    "topic": "图表写作",
+    "pos": "v.",
+    "ipa": "ɪkˈsiːd",
+    "meaning": "超过，超出",
+    "phrase": "exceed the total",
+    "example": "Exports began to exceed imports in the final quarter.",
+    "translation": "最后一个季度出口额开始超过进口额。",
+    "forms": [
+      "exceeding",
+      "exceeded",
+      "exceeds"
+    ]
+  },
+  {
+    "term": "overall",
+    "topic": "图表写作",
+    "pos": "adv.",
+    "ipa": "ˌəʊvərˈɔːl",
+    "meaning": "总体而言",
+    "phrase": "overall, the figures show",
+    "example": "Overall, both regions saw a decline in car ownership.",
+    "translation": "总体来看，两个地区的汽车拥有率均有所下降。",
+    "forms": []
+  },
+  {
+    "term": "account",
+    "topic": "图表写作",
+    "pos": "v.",
+    "ipa": "əˈkaʊnt",
+    "meaning": "（与 for 连用）占比",
+    "phrase": "account for",
+    "example": "Private cars account for a third of all journeys.",
+    "translation": "私家车出行占所有出行的三分之一。",
+    "forms": [
+      "accounting",
+      "accounted",
+      "accounts"
+    ]
+  },
+  {
+    "term": "double",
+    "topic": "图表写作",
+    "pos": "v.",
+    "ipa": "ˈdʌbl",
+    "meaning": "增加一倍，翻倍",
+    "phrase": "double in size",
+    "example": "The number of users is expected to double by 2030.",
+    "translation": "预计到二〇三〇年用户人数将翻一番。",
+    "forms": [
+      "doubling",
+      "doubled",
+      "doubles"
+    ]
+  },
+  {
+    "term": "steady",
+    "topic": "图表写作",
+    "pos": "adj.",
+    "ipa": "ˈstedi",
+    "meaning": "持续的，稳定的",
+    "phrase": "steady growth",
+    "example": "There was a steady increase in domestic tourism.",
+    "translation": "国内旅游持续增长。",
+    "forms": []
+  },
+  {
+    "term": "marginal",
+    "topic": "图表写作",
+    "pos": "adj.",
+    "ipa": "ˈmɑːdʒɪnl",
+    "meaning": "微小的，少量的",
+    "phrase": "a marginal difference",
+    "example": "There was only a marginal difference between the two rates.",
+    "translation": "这两个比率之间仅有微小差异。",
+    "forms": []
+  }
+]

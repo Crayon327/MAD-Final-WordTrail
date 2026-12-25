@@ -1,0 +1,11 @@
+.build/
+.swiftpm/
+.test-output/
+DerivedData/
+*.xcuserstate
+**/xcuserdata/
+node_modules/
+.DS_Store
+__pycache__/
+*.pyc
+ios-verification.log

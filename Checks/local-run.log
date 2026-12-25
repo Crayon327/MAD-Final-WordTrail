@@ -1,0 +1,208 @@
+# Windows x86_64, Swift 6.1.2. Workspace path replaced with <WordTrail>.
+Web entry point matches source and 120 words
+PASS 3 targets, 12 Swift files, shared scheme, property lists, camera and motion keys, RGB icon, 120 cards, offline OCR integrity
+Running swiftc -frontend
+Running swift test
+[0/1] Planning build
+Building for debugging...
+[0/2] Write auxiliary file <WordTrail>\.build\x86_64-unknown-windows-msvc\debug\swift-version--5BB84AF03E792EFB.txt
+Build complete! (0.22s)
+warning: unable to create symbolic link at <WordTrail>\.build\debug: Error Domain=NSCocoaErrorDomain Code=512 "(null)"UserInfo={NSFilePath=<WordTrail>\.build\debug, NSURL=file:///<WordTrail>/.build/debug, NSUnderlyingError=Win32Error(code: 1314)}
+127.0.0.1 - - [25/Dec/2026 19:14:34] "GET /reading.json HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 19:14:34] code 404, message Not Found
+127.0.0.1 - - [25/Dec/2026 19:14:34] "GET /reading.json.unknown HTTP/1.1" 404 -
+Test Suite 'All tests' started at 2026-12-25 11:14:34.148
+
+Test Suite 'debug.xctest' started at 2026-12-25 11:14:34.150
+
+Test Suite 'LexiconTests' started at 2026-12-25 11:14:34.150
+
+Test Case 'LexiconTests.testAllFormsRoundTrip' started at 2026-12-25 11:14:34.150
+
+Test Case 'LexiconTests.testAllFormsRoundTrip' passed (0.007 seconds)
+
+Test Case 'LexiconTests.testAllPromptsHideExactlyOneWord' started at 2026-12-25 11:14:34.157
+
+Test Case 'LexiconTests.testAllPromptsHideExactlyOneWord' passed (0.007 seconds)
+
+Test Case 'LexiconTests.testBoundsAndUnknownWords' started at 2026-12-25 11:14:34.163
+
+Test Case 'LexiconTests.testBoundsAndUnknownWords' passed (0.257 seconds)
+
+Test Case 'LexiconTests.testBuiltInReading' started at 2026-12-25 11:14:34.420
+
+Test Case 'LexiconTests.testBuiltInReading' passed (0.004 seconds)
+
+Test Case 'LexiconTests.testCuratedCollection' started at 2026-12-25 11:14:34.424
+
+Test Case 'LexiconTests.testCuratedCollection' passed (0.004 seconds)
+
+Test Case 'LexiconTests.testInjectedLemmaOnlyFillsGaps' started at 2026-12-25 11:14:34.428
+
+Test Case 'LexiconTests.testInjectedLemmaOnlyFillsGaps' passed (0.004 seconds)
+
+Test Case 'LexiconTests.testOrderBoundariesAndDeduplication' started at 2026-12-25 11:14:34.431
+
+Test Case 'LexiconTests.testOrderBoundariesAndDeduplication' passed (0.003 seconds)
+
+Test Case 'LexiconTests.testRejectAmbiguousIndex' started at 2026-12-25 11:14:34.435
+
+Test Case 'LexiconTests.testRejectAmbiguousIndex' passed (0.004 seconds)
+
+Test Case 'LexiconTests.testSearchByChineseEnglishTopicAndForm' started at 2026-12-25 11:14:34.439
+
+Test Case 'LexiconTests.testSearchByChineseEnglishTopicAndForm' passed (0.005 seconds)
+
+Test Suite 'LexiconTests' passed at 2026-12-25 11:14:34.444
+
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.294 (0.294) seconds
+
+Test Suite 'PassageTests' started at 2026-12-25 11:14:34.444
+
+Test Case 'PassageTests.testAddressPolicy' started at 2026-12-25 11:14:34.444
+
+Test Case 'PassageTests.testAddressPolicy' passed (0.0 seconds)
+
+Test Case 'PassageTests.testLiveReadingService' started at 2026-12-25 11:14:34.444
+
+Test Case 'PassageTests.testLiveReadingService' passed (0.008 seconds)
+
+Test Case 'PassageTests.testRejectBadPayload' started at 2026-12-25 11:14:34.452
+
+Test Case 'PassageTests.testRejectBadPayload' passed (0.0 seconds)
+
+Test Case 'PassageTests.testSmallValidPayload' started at 2026-12-25 11:14:34.453
+
+Test Case 'PassageTests.testSmallValidPayload' passed (0.0 seconds)
+
+Test Suite 'PassageTests' passed at 2026-12-25 11:14:34.453
+
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.009 (0.009) seconds
+
+Test Suite 'PersistenceTests' started at 2026-12-25 11:14:34.453
+
+Test Case 'PersistenceTests.testBadReadingDoesNotReplaceCache' started at 2026-12-25 11:14:34.453
+
+Test Case 'PersistenceTests.testBadReadingDoesNotReplaceCache' passed (0.02 seconds)
+
+Test Case 'PersistenceTests.testCorruptFileCannotBeOverwritten' started at 2026-12-25 11:14:34.473
+
+Test Case 'PersistenceTests.testCorruptFileCannotBeOverwritten' passed (0.026 seconds)
+
+Test Case 'PersistenceTests.testRejectInvalidMutation' started at 2026-12-25 11:14:34.499
+
+Test Case 'PersistenceTests.testRejectInvalidMutation' passed (0.004 seconds)
+
+Test Case 'PersistenceTests.testSaveAndReopen' started at 2026-12-25 11:14:34.503
+
+Test Case 'PersistenceTests.testSaveAndReopen' passed (0.026 seconds)
+
+Test Case 'PersistenceTests.testWriteFailureKeepsLastBook' started at 2026-12-25 11:14:34.529
+
+Test Case 'PersistenceTests.testWriteFailureKeepsLastBook' passed (0.01 seconds)
+
+Test Suite 'PersistenceTests' passed at 2026-12-25 11:14:34.539
+
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.086 (0.086) seconds
+
+Test Suite 'ScheduleTests' started at 2026-12-25 11:14:34.539
+
+Test Case 'ScheduleTests.testArchiveRoundTrip' started at 2026-12-25 11:14:34.539
+
+Test Case 'ScheduleTests.testArchiveRoundTrip' passed (0.0 seconds)
+
+Test Case 'ScheduleTests.testCalendarBoundaryAndDailyCounters' started at 2026-12-25 11:14:34.539
+
+Test Case 'ScheduleTests.testCalendarBoundaryAndDailyCounters' passed (0.0 seconds)
+
+Test Case 'ScheduleTests.testDaylightSavingPreservesHour' started at 2026-12-25 11:14:34.539
+
+Test Case 'ScheduleTests.testDaylightSavingPreservesHour' passed (0.0 seconds)
+
+Test Case 'ScheduleTests.testEarlyGoodAfterLapseKeepsReminder' started at 2026-12-25 11:14:34.540
+
+Test Case 'ScheduleTests.testEarlyGoodAfterLapseKeepsReminder' passed (0.0 seconds)
+
+Test Case 'ScheduleTests.testEarlyPracticeNeverPostpones' started at 2026-12-25 11:14:34.540
+
+Test Case 'ScheduleTests.testEarlyPracticeNeverPostpones' passed (0.0 seconds)
+
+Test Case 'ScheduleTests.testFilteringAndLearnedExclusion' started at 2026-12-25 11:14:34.540
+
+Test Case 'ScheduleTests.testFilteringAndLearnedExclusion' passed (0.004 seconds)
+
+Test Case 'ScheduleTests.testForgottenItemReturnsExactlyWhenDue' started at 2026-12-25 11:14:34.544
+
+Test Case 'ScheduleTests.testForgottenItemReturnsExactlyWhenDue' passed (0.004 seconds)
+
+Test Case 'ScheduleTests.testInvalidBookIsRejected' started at 2026-12-25 11:14:34.547
+
+Test Case 'ScheduleTests.testInvalidBookIsRejected' passed (0.003 seconds)
+
+Test Case 'ScheduleTests.testLearnEveryCard' started at 2026-12-25 11:14:34.551
+
+Test Case 'ScheduleTests.testLearnEveryCard' passed (0.005 seconds)
+
+Test Case 'ScheduleTests.testNewRatingsHaveDistinctDueDates' started at 2026-12-25 11:14:34.556
+
+Test Case 'ScheduleTests.testNewRatingsHaveDistinctDueDates' passed (0.0 seconds)
+
+Test Case 'ScheduleTests.testProgressionAndCeiling' started at 2026-12-25 11:14:34.556
+
+Test Case 'ScheduleTests.testProgressionAndCeiling' passed (0.0 seconds)
+
+Test Case 'ScheduleTests.testReviewSortedByDueThenByTerm' started at 2026-12-25 11:14:34.556
+
+Test Case 'ScheduleTests.testReviewSortedByDueThenByTerm' passed (0.004 seconds)
+
+Test Case 'ScheduleTests.testStarsAndClipsAreIndependent' started at 2026-12-25 11:14:34.559
+
+Test Case 'ScheduleTests.testStarsAndClipsAreIndependent' passed (0.003 seconds)
+
+Test Suite 'ScheduleTests' passed at 2026-12-25 11:14:34.563
+
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.024 (0.024) seconds
+
+Test Suite 'debug.xctest' passed at 2026-12-25 11:14:34.563
+
+	 Executed 31 tests, with 0 failures (0 unexpected) in 0.413 (0.413) seconds
+
+Test Suite 'All tests' passed at 2026-12-25 11:14:34.563
+
+	 Executed 31 tests, with 0 failures (0 unexpected) in 0.413 (0.413) seconds
+
+◊ Test run started.
+
+→ Testing Library Version: 6.1.2 (d6b70f9ef9eb207)
+
+→ Target Platform: x86_64-unknown-windows-msvc
+
+√ Test run with 0 tests passed after 0.001 seconds.
+
+Running node Checks/browser.cjs
+PASS 1 120 words and all 262 alternate spellings or headwords
+PASS 2 goal and topic persist
+PASS 3 bookmark and flip do not auto-grade
+PASS 4 forgotten word appears at exact ten-minute boundary
+PASS 5 cloze, case folding, round summary and early review
+PASS 6 wrong answers are shown as text and remain reviewable
+PASS 7 plain word review and persisted next new card
+PASS 8 real offline image OCR and ordered matches for seven words
+PASS 9 selection, deduplication and no raw photo transcript in persistent state
+PASS 10 file picker and invalid image recovery
+PASS 11 editing invalidates stale matches, whole tokens, US spelling, empty set
+PASS 12 library, removal, bilingual search and filtered practice
+PASS 13 spaced schedule progresses to 30-day ceiling
+127.0.0.1 - - [25/Dec/2026 19:14:39] "GET /reading.json HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 19:14:39] code 404, message Not Found
+127.0.0.1 - - [25/Dec/2026 19:14:39] "GET /reading.json.bad HTTP/1.1" 404 -
+PASS 14 real loopback GET, HTTP 404, then offline cached reading
+PASS 15 network requests restricted to explicit loopback test
+PASS 16 corrupt storage is preserved
+PASS 17 320px dark layout, all 120 headings, four navigation pages
+PASS 18 390px light layout, all 120 headings, four navigation pages
+PASS 19 768px light layout, all 120 headings, four navigation pages
+PASS 20 1320px light layout, all 120 headings, four navigation pages
+PASS 21 completed all cards, then reloaded
+PASS 22 no uncaught page errors
+Browser checks completed: 22

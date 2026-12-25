@@ -1,0 +1,181 @@
+/* Isolated Chrome profiles. No external web service is required. */
+"use strict";
+const {chromium}=require("playwright-core");
+const fs=require("node:fs"),path=require("node:path"),assert=require("node:assert/strict");
+const {pathToFileURL}=require("node:url");
+const root=path.resolve(__dirname,".."), url=pathToFileURL(path.join(root,"打开词径.html")).href;
+const server=process.env.WORDTRAIL_TEST_SERVER;
+const chrome=process.env.CHROME_PATH||["/Applications/Google Chrome.app/Contents/MacOS/Google Chrome","/usr/bin/google-chrome","C:/Program Files/Google/Chrome/Application/chrome.exe"].find(s=>fs.existsSync(s));
+const issues=[],requests=[];
+let n=0;
+const pass=label=>console.log("PASS "+(++n)+" "+label);
+(async()=>{
+ assert(server&&chrome,"Use python3 Checks/verify.py --web with CHROME_PATH set.");
+ const browser=await chromium.launch({headless:true,executablePath:chrome});
+ try{
+  async function surface(width=1320,height=820,theme="light"){
+   const page=await browser.newPage({viewport:{width,height},locale:"zh-CN",offline:true,reducedMotion:"reduce",colorScheme:theme});
+   page.setDefaultTimeout(6000);
+   page.on("pageerror",e=>issues.push(e.message));
+   page.on("request",request=>{if(/^https?:/.test(request.url()))requests.push(request.url());});
+   await page.goto(url);
+   return page;
+  }
+  const p=await surface();
+  const click=selector=>p.locator(selector).first().click();
+  const nav=name=>click('nav [data-nav="'+name+'"]');
+  const word=()=>p.locator(".word h2").textContent();
+  const book=()=>p.evaluate(()=>Trail.book);
+  assert.equal(await word(),"sustainable");
+  assert.equal(await p.locator(".definition").count(),0);
+  assert.equal(await p.evaluate(()=>Trail.words.length),120);
+  assert.equal(await p.evaluate(()=>Trail.forms.size),262);
+  assert.equal(await p.evaluate(()=>Trail.words.every(w=>[w.term,...w.forms].every(f=>Trail.matches(f)[0]===w.term))),true);
+  pass("120 words and all 262 alternate spellings or headwords");
+  await click("[data-goal]"); await click('[data-plan="5"]');
+  await p.selectOption("#topic","图表写作");
+  assert.equal(await word(),"proportion");
+  await p.reload();assert.equal((await book()).goal,5);assert.equal(await word(),"proportion");
+  await p.selectOption("#topic","");
+  pass("goal and topic persist");
+  await click(".card [data-star]");await p.keyboard.press("Space");
+  assert.match(await p.locator(".definition").textContent(),/可持续/);
+  assert.deepEqual((await book()).stars,["sustainable"]);
+  assert.deepEqual((await book()).records,{});
+  pass("bookmark and flip do not auto-grade");
+  await p.keyboard.press("1");assert.equal(await word(),"habitat");
+  const initial=(await book()).records.sustainable;
+  assert.equal(initial.due-initial.last,600000);
+  assert.deepEqual(await p.evaluate(due=>[Trail.learned(due-1),Trail.learned(due)],initial.due),[[],["sustainable"]]);
+  pass("forgotten word appears at exact ten-minute boundary");
+  await nav("review");
+  await click('[data-run="all"]');
+  assert.equal(await p.locator(".word").count(),0);
+  assert(!/sustainable/i.test(await p.locator(".card").innerText()));
+  await p.fill("#spelling","SUSTAINABLE");await p.press("#spelling","Enter");
+  assert.equal(await p.locator(".verdict").innerText(),"拼写正确");
+  await click('[data-rate="2"]');
+  assert.equal((await book()).records.sustainable.due,initial.due);
+  assert.equal(await p.locator(".final h1").innerText(),"本轮完成");
+  pass("cloze, case folding, round summary and early review");
+  await click("[data-end]");await click('[data-run="weak"]');await p.fill("#spelling","wrong <b>text</b>");
+  await click("[data-reveal]");assert.equal(await p.locator(".verdict b").count(),0);
+  assert.match(await p.locator(".verdict").innerText(),/wrong <b>text/);
+  await click('[data-rate="1"]');
+  pass("wrong answers are shown as text and remain reviewable");
+  await nav("review");
+  await click('[data-mode="plain"]');await click('[data-run="all"]');
+  assert.equal(await word(),"sustainable");
+  await click("[data-end]");await nav("learn");await p.reload();
+  assert.equal(await word(),"habitat");
+  pass("plain word review and persisted next new card");
+  await nav("read");
+  await click("[data-sample]");
+  await p.waitForFunction(()=>!ui.busy);
+  const first=await p.evaluate(()=>ui.hits);
+  assert.deepEqual(first,["urban","biodiversity","habitat","ecosystem","resilient","mitigate","encourage"]);
+  assert.match(await p.inputValue("#passage"),/habitats/);
+  assert.equal(requests.length,0);
+  pass("real offline image OCR and ordered matches for seven words");
+  await click('[data-pick="urban"]');await click("[data-collect]");
+  assert.equal(await word(),"biodiversity");
+  assert.equal((await book()).clips.length,6);
+  await click("[data-end]");await click("[data-collect]");
+  assert.equal((await book()).clips.length,6);
+  await click("[data-end]");
+  assert(!JSON.stringify(await book()).includes("Urban parks"));
+  pass("selection, deduplication and no raw photo transcript in persistent state");
+  await click("[data-clear]");
+  await p.setInputFiles("#file",path.join(root,"WordTrail/Passage.png"));await p.waitForFunction(()=>!ui.busy&&ui.hits.length===7);
+  assert.deepEqual(await p.evaluate(()=>ui.hits),first);
+  await p.setInputFiles("#file",{name:"invalid.png",mimeType:"image/png",buffer:Buffer.from("invalid")});
+  await p.waitForFunction(()=>!ui.busy);assert.match(await p.locator("#msg").innerText(),/无法读取/);
+  pass("file picker and invalid image recovery");
+  await p.fill("#passage","restored, habitats, URBAN, urban. unurban, labor and labour. data4urban.");
+  await click("[data-extract]");
+  assert.deepEqual(await p.evaluate(()=>ui.hits),["restore","habitat","urban","labour"]);
+  await click("[data-select]");assert(await p.locator("[data-collect]").isDisabled());
+  await p.fill("#passage","words beyond this particular set");await click("[data-extract]");
+  assert.equal(await p.locator(".pick").count(),0);
+  pass("editing invalidates stale matches, whole tokens, US spelling, empty set");
+  await nav("shelf");await click('[data-filter="clips"]');
+  assert.equal(await p.locator(".shelfrow").count(),6);
+  await click('[data-unclip="habitat"]');assert.equal((await book()).clips.length,5);
+  await click('[data-filter="all"]');await p.fill("#search","栖息地");
+  assert.equal(await p.locator(".shelfrow").count(),1);
+  await p.fill("#search","HABITATS");await click('[data-run="shelf"]');assert.equal(await word(),"habitat");
+  pass("library, removal, bilingual search and filtered practice");
+  const study=await p.evaluate(()=>{
+    let record,intervals=[];
+    for(let i=0;i<6;i++){
+      record=Trail.schedule(record,2,record?.due||Date.now());
+      intervals.push(record.stage);
+    }
+    return intervals;
+  });
+  assert.deepEqual(study,[2,3,4,5,5,5]);
+  pass("spaced schedule progresses to 30-day ceiling");
+  assert.equal(requests.length,0);
+  await p.context().setOffline(false);
+  await nav("read");await click("summary");await p.fill("#source",server);await click("[data-fetch]");
+  await p.waitForFunction(()=>!ui.busy);
+  assert.equal((await book()).cache.title,"The morning journey");
+  assert((await p.evaluate(()=>ui.hits)).includes("commute"));
+  await p.fill("#source",server+".bad");await click("[data-fetch]");
+  await p.waitForFunction(()=>!ui.busy);
+  assert.match(await p.innerText("#msg"),/保留/);
+  await p.context().setOffline(true);
+  await p.reload();await nav("read");await click("summary");await click("[data-cache]");
+  assert.match(await p.inputValue("#passage"),/commute/);
+  pass("real loopback GET, HTTP 404, then offline cached reading");
+  assert(requests.every(u=>u===server||u===server+".bad"));
+  assert(requests.includes(server)&&requests.includes(server+".bad"));
+  pass("network requests restricted to explicit loopback test");
+  await p.evaluate(()=>localStorage.setItem("wordtrail.ielts.v1","{broken"));
+  await p.reload();assert(await p.locator("#warning").isVisible());
+  await click("[data-reveal]");await click("[data-rate='2']");
+  assert.equal(await p.evaluate(()=>localStorage.getItem("wordtrail.ielts.v1")),"{broken");
+  pass("corrupt storage is preserved");
+  await p.close();
+  for(const [width,height,theme] of [[320,640,"dark"],[390,844,"light"],[768,1024,"light"],[1320,820,"light"]]){
+    const m=await surface(width,height,theme);
+    const fit=async()=>{
+      const problem=await m.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+1||
+        [...document.querySelectorAll(".word h2,.shelfword b,.prompt,.card")].some(x=>x.scrollWidth>x.clientWidth+1));
+      assert(!problem,"horizontal overflow at "+width+"px");
+    };
+    await fit();
+    const overflow=await m.evaluate(()=>{
+      const issues=[];
+      for(const w of Trail.words){
+        document.querySelector(".stage").innerHTML=card(w);
+        const h=document.querySelector(".word h2");
+        if(h.scrollWidth>h.clientWidth+1)issues.push(w.term);
+      }
+      draw();return issues;
+    });
+    assert.deepEqual(overflow,[],"word overflow at "+width);
+    await m.click("[data-reveal]");await fit();
+    await m.click("[data-rate='2']");await m.click("nav [data-nav='review']");await fit();
+    await m.click("[data-run='all']");await fit();
+    await m.click("nav [data-nav='read']");await m.click("[data-text]");await fit();
+    await m.click("nav [data-nav='shelf']");await fit();
+    await m.close();pass(width+"px "+theme+" layout, all 120 headings, four navigation pages");
+  }
+  const p2=await surface();
+  await p2.evaluate(()=>{
+    const start=Date.now();
+    for(const w of Trail.words) Trail.grade(w.term,2,start);
+    draw();
+  });
+  assert.equal(await p2.locator(".empty h2").innerText(),"本组已学完");
+  await p2.reload();
+  assert.equal(await p2.evaluate(()=>Trail.learned().length),120);
+  assert.equal(await p2.evaluate(()=>Trail.today()),120);
+  pass("completed all cards, then reloaded");
+  await p2.close();
+  assert.deepEqual(issues,[]);
+  pass("no uncaught page errors");
+  console.log("Browser checks completed:",n);
+ }finally{await browser.close();}
+})().catch(error=>{console.error(error);process.exitCode=1;});

@@ -1,0 +1,31 @@
+name: WordTrail iOS verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  simulator:
+    runs-on: macos-15
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify shared Swift logic and test the iOS app
+        shell: bash
+        run: |
+          set -eo pipefail
+          xcodebuild -version
+          swift --version
+          python3 -B Checks/verify.py --ios 2>&1 | tee ios-verification.log
+      - name: Save Xcode results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wordtrail-verification
+          include-hidden-files: true
+          retention-days: 7
+          path: |
+            ios-verification.log
+            .test-output/*/xcode.log
+            .test-output/*/WordTrail.xcresult/
